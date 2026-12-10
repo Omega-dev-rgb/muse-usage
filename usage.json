@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:24:42+09:00",
+  "updatedAt": "2026-12-11T06:48:35+09:00",
   "services": [
     {
       "id": "muse",
@@ -32,19 +32,19 @@
       "id": "chatgpt",
       "name": "ChatGPT",
       "period": "Weekly",
-      "usedPercent": 5,
-      "remainingPercent": 95,
+      "usedPercent": 7,
+      "remainingPercent": 93,
       "resetsAt": "2026-12-17T19:04:20+09:00",
-      "updatedAt": "2026-12-11T00:48:52+09:00"
+      "updatedAt": "2026-12-11T06:48:35+09:00"
     },
     {
       "id": "chatgpt-5h",
       "name": "ChatGPT",
       "period": "5h",
-      "usedPercent": 14,
-      "remainingPercent": 86,
-      "resetsAt": "2026-12-11T05:17:59+09:00",
-      "updatedAt": "2026-12-11T00:48:52+09:00"
+      "usedPercent": 0,
+      "remainingPercent": 100,
+      "resetsAt": "2026-12-11T11:48:33+09:00",
+      "updatedAt": "2026-12-11T06:48:35+09:00"
     },
     {
       "id": "gemini",
