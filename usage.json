@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:24:42+09:00",
+  "updatedAt": "2026-12-11T03:42:26+09:00",
   "services": [
     {
       "id": "muse",
@@ -68,10 +68,10 @@
       "id": "grok",
       "name": "Grok",
       "period": "Weekly",
-      "usedPercent": 35,
-      "remainingPercent": 65,
+      "usedPercent": 36,
+      "remainingPercent": 64,
       "resetsAt": "2026-12-14T22:32:00+09:00",
-      "updatedAt": "2026-12-10T21:42:09+09:00"
+      "updatedAt": "2026-12-11T03:42:26+09:00"
     },
     {
       "id": "antigravity",
