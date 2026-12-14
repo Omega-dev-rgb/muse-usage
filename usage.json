@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-14T19:32:37+09:00",
+  "updatedAt": "2026-12-14T21:24:39+09:00",
   "services": [
     {
       "id": "muse",
       "name": "Muse",
       "period": "Weekly",
-      "usedPercent": 69,
-      "remainingPercent": 31,
+      "usedPercent": 70,
+      "remainingPercent": 30,
       "resetsAt": "2026-12-17T20:10:00+09:00",
-      "updatedAt": "2026-12-14T19:24:37+09:00"
+      "updatedAt": "2026-12-14T21:24:39+09:00"
     },
     {
       "id": "claude",
