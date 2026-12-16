@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:24:50+09:00",
+  "updatedAt": "2026-12-17T03:56:55+09:00",
   "services": [
     {
       "id": "muse",
@@ -77,19 +77,19 @@
       "id": "antigravity",
       "name": "Antigravity",
       "period": "Weekly",
-      "usedPercent": 5,
-      "remainingPercent": 95,
+      "usedPercent": 24,
+      "remainingPercent": 76,
       "resetsAt": "2026-12-21T08:38:19+09:00",
-      "updatedAt": "2026-12-16T21:56:58+09:00"
+      "updatedAt": "2026-12-17T03:56:55+09:00"
     },
     {
       "id": "antigravity-5h",
       "name": "Antigravity",
       "period": "5h",
-      "usedPercent": 1,
-      "remainingPercent": 99,
-      "resetsAt": "2026-12-17T01:56:45+09:00",
-      "updatedAt": "2026-12-16T21:56:58+09:00"
+      "usedPercent": 48,
+      "remainingPercent": 52,
+      "resetsAt": "2026-12-17T06:56:45+09:00",
+      "updatedAt": "2026-12-17T03:56:55+09:00"
     }
   ]
 }
