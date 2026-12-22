@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:32:52+09:00",
+  "updatedAt": "2026-12-22T09:24:38+09:00",
   "services": [
     {
       "id": "muse",
@@ -8,7 +8,7 @@
       "usedPercent": 54,
       "remainingPercent": 46,
       "resetsAt": "2026-12-24T20:11:00+09:00",
-      "updatedAt": "2026-12-22T05:24:38+09:00"
+      "updatedAt": "2026-12-22T09:24:38+09:00"
     },
     {
       "id": "claude",
