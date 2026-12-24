@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:24:53+09:00",
+  "updatedAt": "2026-12-24T12:42:54+09:00",
   "services": [
     {
       "id": "muse",
@@ -17,16 +17,16 @@
       "usedPercent": 33,
       "remainingPercent": 67,
       "resetsAt": "2026-12-24T23:00:00+09:00",
-      "updatedAt": "2026-12-24T11:24:53+09:00"
+      "updatedAt": "2026-12-24T12:42:54+09:00"
     },
     {
       "id": "claude-session",
       "name": "Claude",
       "period": "Session",
-      "usedPercent": 11,
-      "remainingPercent": 89,
-      "resetsAt": "2026-12-24T11:40:00+09:00",
-      "updatedAt": "2026-12-24T11:24:53+09:00"
+      "usedPercent": 1,
+      "remainingPercent": 99,
+      "resetsAt": "2026-12-24T16:40:00+09:00",
+      "updatedAt": "2026-12-24T12:42:54+09:00"
     },
     {
       "id": "chatgpt",
