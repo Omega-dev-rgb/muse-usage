@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:24:47+09:00",
+  "updatedAt": "2026-12-24T13:32:49+09:00",
   "services": [
     {
       "id": "muse",
@@ -53,16 +53,16 @@
       "usedPercent": 1,
       "remainingPercent": 99,
       "resetsAt": "2026-12-28T01:46:00+09:00",
-      "updatedAt": "2026-12-23T19:32:38+09:00"
+      "updatedAt": "2026-12-24T13:32:49+09:00"
     },
     {
       "id": "gemini-5h",
       "name": "Gemini",
       "period": "5h",
-      "usedPercent": 5,
-      "remainingPercent": 95,
-      "resetsAt": "2026-12-23T21:46:00+09:00",
-      "updatedAt": "2026-12-23T19:32:38+09:00"
+      "usedPercent": 0,
+      "remainingPercent": 100,
+      "resetsAt": "2026-12-24T17:46:00+09:00",
+      "updatedAt": "2026-12-24T13:32:49+09:00"
     },
     {
       "id": "grok",
