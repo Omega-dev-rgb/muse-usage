@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:24:50+09:00",
+  "updatedAt": "2026-12-26T09:42:44+09:00",
   "services": [
     {
       "id": "muse",
@@ -71,7 +71,7 @@
       "usedPercent": 1,
       "remainingPercent": 99,
       "resetsAt": "2026-12-28T22:32:00+09:00",
-      "updatedAt": "2026-12-26T03:42:05+09:00"
+      "updatedAt": "2026-12-26T09:42:44+09:00"
     },
     {
       "id": "antigravity",
